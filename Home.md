@@ -68,3 +68,5 @@ Each layer of the Defense in Depth strategy contributes to achieving the three c
 Frameworks like **Defense in Depth** and the **Shared Responsibility Model** (which defines the division of security responsibilities between cloud providers and customers) help reinforce these principles and ensure a secure environment across all layers.
 
 ![NotebookLM Mind Map (2)](https://github.com/user-attachments/assets/2ceceeca-cf1f-4ab6-a5b6-b3ca4a62504c)
+![image](https://github.com/user-attachments/assets/8e9dfa7d-7590-49d5-95b6-40927539066d)
+
